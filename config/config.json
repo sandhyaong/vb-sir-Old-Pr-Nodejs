@@ -1,0 +1,13 @@
+{
+    "development": {
+        "PORT": 4202,
+        "MONGODB_URI": "mongodb://localhost:27017/BSMS",
+        "JWT_SECRET": "SECRET#123",
+        "JWT_EXP": "1440m"
+    },
+    "production": {
+        "MONGODB_URI": "mongodb+srv://BSMS:BSMS@bsms.48zrrj3.mongodb.net/bsms",
+        "JWT_SECRET": "SECRET#123",
+        "JWT_EXP": "1440m"
+    }
+}

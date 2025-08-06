@@ -1,0 +1,12 @@
+{
+    "userId": "0123322132",
+    "companyName": "demo",
+    "companyEmail" : "demo@mail.com",
+    "companyContact" : "(123)456-1234",
+    "companyURL": "http://demourl.com",
+    "companyAddress": "near green tree",
+    "companyTown": "demo1",
+    "companyCity": "demo2",
+    "companyState": "Chhattisgarh",
+    "companyPinCode": "495001"
+}
